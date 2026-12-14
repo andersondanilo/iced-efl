@@ -189,4 +189,4 @@ docs/adr/              architecture decision records
 
 ## License
 
-No license has been chosen yet. `enkindle`, which this project builds on, is BSD-2-Clause.
+Licensed under the [BSD 2-Clause License](LICENSE), the same license as [`enkindle`](https://crates.io/crates/enkindle), which this project builds on.
