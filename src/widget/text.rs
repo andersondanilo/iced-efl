@@ -59,7 +59,8 @@ struct State {
     object: Option<Object>,
     content: String,
     size: i32,
-    color: Option<Color>,
+    // `None` until the colour is first applied: a textblock draws nothing without one.
+    color: Option<Option<Color>>,
 }
 
 impl Drop for State {
@@ -110,7 +111,7 @@ impl<Message, Theme> Widget<Message, Theme, Renderer> for Text<'_> {
             object.set_font_size(size);
             state.size = size;
         }
-        if state.color != self.color {
+        if state.color != Some(self.color) {
             let color = self.color.unwrap_or(Color::BLACK);
             object.set_text_color(
                 (color.r * 255.0).round() as u8,
@@ -118,7 +119,7 @@ impl<Message, Theme> Widget<Message, Theme, Renderer> for Text<'_> {
                 (color.b * 255.0).round() as u8,
                 (color.a * 255.0).round() as u8,
             );
-            state.color = self.color;
+            state.color = Some(self.color);
         }
         if state.content != self.content {
             object.set_text(&self.content);
