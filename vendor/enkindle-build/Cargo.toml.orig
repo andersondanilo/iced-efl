@@ -1,0 +1,15 @@
+[package]
+name = "enkindle-build"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+description = "Build-time discovery and validation of the EFL for the enkindle crates"
+license.workspace = true
+repository.workspace = true
+homepage.workspace = true
+authors.workspace = true
+publish.workspace = true
+
+[lib]
+# The crate is used from build scripts, so it must be usable as a build-dependency.
+path = "src/lib.rs"

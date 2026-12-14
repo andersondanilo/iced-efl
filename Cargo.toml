@@ -5,3 +5,13 @@ edition = "2024"
 
 [dependencies]
 enkindle = "1.30.0"
+enkindle-sys = "1.30"
+iced_core = "0.14"
+iced_runtime = "0.14"
+iced_widget = { version = "0.14", default-features = false }
+
+[build-dependencies]
+enkindle-build = "1.30"
+
+[patch.crates-io]
+enkindle-build = { path = "vendor/enkindle-build" }
