@@ -2,7 +2,13 @@
 name = "iced-efl"
 version = "0.1.0"
 edition = "2024"
+description = "An iced renderer for the Enlightenment Foundation Libraries (EFL), using native EFL widgets"
 license = "BSD-2-Clause"
+repository = "https://github.com/andersondanilo/iced-efl"
+readme = "README.md"
+keywords = ["iced", "efl", "enlightenment", "gui", "wayland"]
+categories = ["gui"]
+exclude = ["AGENTS.md", "CLAUDE.md"]
 
 [dependencies]
 enkindle = "1.30.0"
